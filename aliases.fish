@@ -42,9 +42,15 @@ alias gunc 'git reset --soft HEAD~1'
 alias gm 'git merge'
 alias gms 'git merge --squash'
 alias gam 'git commit --amend --reset-author'
+alias grem 'git remote'
 alias grv 'git remote -v'
 alias grr 'git remote rm'
 alias grad 'git remote add'
+alias grso 'git remote show origin'
+alias grsu 'git remote set-url'    # grsu origin <url>
+alias grgu 'git remote get-url'    # grgu origin
+alias grmv 'git remote rename'     # grmv old new
+alias grp 'git remote prune'       # grp origin  (drop stale remote branches)
 
 # Log
 alias gl 'git log'
